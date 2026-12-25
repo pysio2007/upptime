@@ -1,7 +1,7 @@
 url: https://bitwarden.pysio.online/
-status: down
-code: 502
-responseTime: 887
-lastUpdated: 2026-12-25T02:56:31.116Z
+status: up
+code: 200
+responseTime: 2206
+lastUpdated: 2026-12-25T07:31:00.917Z
 startTime: 2025-01-12T18:44:32.912Z
 generator: Upptime <https://github.com/upptime/upptime>
